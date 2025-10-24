@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lively-aarav-ed8d0e2055-srv
+spec:
+  selector:
+    app: lively-aarav-ed8d0e2055
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
